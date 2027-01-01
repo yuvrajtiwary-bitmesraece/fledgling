@@ -24,30 +24,30 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
-    "@clerk/nextjs": "^6.39.9",
+    "@clerk/nextjs": "^6.39.12",
     "@clerk/themes": "^2.4.57",
-    "@google/genai": "^3.6.1",
+    "@google/genai": "^3.12.0",
     "@neondatabase/serverless": "^0.10.4",
-    "@radix-ui/react-slot": "^1.1.2",
+    "@radix-ui/react-slot": "^1.5.6",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",
     "lucide-react": "^0.577.0",
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-webcam": "^7.2.0",
     "server-only": "^0.0.1",
     "sonner": "^2.0.8",
-    "tailwind-merge": "^3.7.1"
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@next/env": "^16.4.6",
     "drizzle-kit": "^0.31.11",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.4.6",
-    "postcss": "^8.5.34",
+    "eslint-config-next": "^16.5.3",
+    "postcss": "^8.5.35",
     "tailwindcss": "^3.4.19"
   },
   "overrides": {
